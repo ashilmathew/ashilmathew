@@ -9,15 +9,15 @@ I'm in my final semester and looking for roles in **IoT/embedded, full-stack (ME
 ## What I'm working on
 
 - **Hardware security (M.Tech project):** detecting hardware Trojans in an Ascon lightweight cryptography core, in VHDL on an Artix-7 FPGA
-- **LoRaWAN gateway scheduler (M.Tech mini project):** a scheduling algorithm for LoRaWAN gateways
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
+| **[LoRaWAN scheduler](https://github.com/ashilmathew/lorawan-scheduler)** (M.Tech mini project) | Trust-aware packet scheduler for LoRaWAN gateways, compared with five standard schedulers in simulation | Python, pandas, ns-3 data |
 | **Solar plant monitor** (internship) | Monitors solar panels across multiple plants, from sensor board to dashboard | PIC16F877A, Embedded C, KiCad, Python, React |
 | **[Rep Log](https://mytrackere.netlify.app)** | Workout tracker that logs every exercise, set and rep, with a login for each user | React, Python |
-| **Incident reporting system** (B.Tech project) | Public crime and accident reporting, with crime hotspot forecasting | Django, linear regression |
+| **[Incident reporting system](https://github.com/ashilmathew/incident-backend)** (B.Tech project) | Public crime and emergency reporting, with crime trend forecasting | Django, scikit-learn |
 | **[Library Management System](https://github.com/ashilmathew/Library-Management-System)** | Library management web app | PHP |
 
 ## Skills
